@@ -1,1 +1,1 @@
-Welcome to the android-json-serializable-sample wiki!
+See full example at [sample project](https://github.com/lemberg/android-json-serializable-sample/tree/master/app/src/main/java/com/ls/jsonserializablesample).
